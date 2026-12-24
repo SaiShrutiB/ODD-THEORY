@@ -1,4 +1,3 @@
-
 # ODD THEORY – Project Brief
 ODD THEORY is a curated e-commerce store for quirky, creative, and functional products.
 Customers can explore interesting products and discover collections through the website.
