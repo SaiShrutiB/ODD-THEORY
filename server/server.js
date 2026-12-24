@@ -16,8 +16,15 @@ app.get("/api/health", (req, res) => {
     });
 });
 
+
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {
+app.listen(PORT, (err) => {
+    if (err) {
+        console.error("Failed to start server:", err.message);
+        process.exit(1);
+    }
+
     console.log(`ODD THEORY server running on port ${PORT}`);
 });
+
